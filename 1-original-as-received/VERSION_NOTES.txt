@@ -1,0 +1,1 @@
+﻿Version 1: restored original-style workspace snapshot.`r`nThis copy is meant to reflect the original folder state rather than the Codex-modified variant.

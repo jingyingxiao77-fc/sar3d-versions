@@ -1,0 +1,1 @@
+﻿Version 3: Codex-modified version through 2026-03-19.`r`nIncludes environment helper scripts, compatibility fixes, and the reconstructed SAR shader/light compatibility layer.

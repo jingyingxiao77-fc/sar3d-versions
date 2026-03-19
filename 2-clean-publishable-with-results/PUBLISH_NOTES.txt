@@ -1,0 +1,1 @@
+﻿Version 2: clean publishable copy with result images.`r`nIncluded: source code, helper scripts, selected model assets, and result image folders.`r`nExcluded: .venv, cache/tmp folders, random 4-byte temp files, keys, editor metadata, and unrelated runtime artifacts.
